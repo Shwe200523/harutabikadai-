@@ -6,6 +6,10 @@
 
 body {
   background-color: #f3e3e7;
+  background-image: url(../img/bg_washi.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
   color: #2b2729;
   font-family: "Zen Maru Gothic", sans-serif;
   font-weight: 500;
@@ -79,30 +83,86 @@ ul {
 
   img {
     position: absolute;
+    object-fit: cover;
   }
 
   .side_left_photo01 {
     top: 10%;
-    left: 0;
-    width: 42%;
+    left: 4%;
+    height: 24%;
+    max-width: 42%;
   }
 
   .side_left_photo02 {
-    top: 26%;
-    left: 54%;
-    width: 26%;
+    top: 24%;
+    left: 60%;
+    height: 33%;
+    max-width: 36%;
   }
 
   .side_left_photo03 {
     top: 56%;
-    left: 8%;
-    width: 34%;
+    left: 10%;
+    height: 19%;
+    max-width: 36%;
   }
 
   .side_left_photo04 {
     top: 68%;
-    left: 48%;
-    width: 40%;
+    left: 54%;
+    height: 23%;
+    max-width: 42%;
+  }
+
+  .side_left_photo05,
+  .side_left_photo06 {
+    display: none;
+  }
+
+  @media (min-width: 1700px) {
+    &::before {
+      left: 62%;
+    }
+
+    .side_left_photo01 {
+      top: 8%;
+      left: 3%;
+      max-width: 30%;
+    }
+
+    .side_left_photo02 {
+      top: 22%;
+      left: 40%;
+      max-width: 22%;
+    }
+
+    .side_left_photo03 {
+      top: 52%;
+      left: 8%;
+      max-width: 28%;
+    }
+
+    .side_left_photo04 {
+      top: 66%;
+      left: 38%;
+      max-width: 28%;
+    }
+
+    .side_left_photo05 {
+      top: 10%;
+      left: 68%;
+      display: block;
+      height: 22%;
+      max-width: 29%;
+    }
+
+    .side_left_photo06 {
+      top: 50%;
+      left: 70%;
+      display: block;
+      height: 20%;
+      max-width: 27%;
+    }
   }
 
   .side_left_btn {
@@ -126,6 +186,14 @@ ul {
 
     &:hover {
       transform: scale(1.05);
+    }
+
+    @media (min-width: 1700px) {
+      left: 42%;
+    }
+
+    @media (max-width: 1000px), (max-height: 700px) {
+      display: none;
     }
   }
 
